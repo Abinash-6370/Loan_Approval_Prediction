@@ -99,17 +99,6 @@ The models were evaluated using:
 
 ---
 
-## 📈 Models Comparison
-
-| Model | Purpose |
-|--------|----------|
-| Logistic Regression | Baseline Linear Classifier |
-| K-Nearest Neighbors | Distance-Based Classification |
-| Naive Bayes | Probabilistic Classification |
-| Support Vector Machine | Maximum Margin Classification |
-
----
-
 ## 📁 Project Structure
 
 ```
