@@ -121,7 +121,6 @@ The models were evaluated using:
 - Machine Learning Enthusiast
 
 GitHub: https://github.com/abinash-6370
-
 ---
 
 ## ⭐ If you found this project useful, don't forget to Star the repository!
