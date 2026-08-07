@@ -36,6 +36,8 @@ Financial institutions receive thousands of loan applications every day. Manuall
 - K-Nearest Neighbors (KNN)
 - Naive Bayes
 - Support Vector Machine (SVM)
+- RandomForest
+- XGBOOST
 
 ---
 
@@ -99,28 +101,11 @@ The models were evaluated using:
 
 ---
 
-## 📁 Project Structure
-
-```
-Loan-Approval-Prediction/
-│
-├── Loan_Approval.ipynb
-├── loan_data.csv
-├── README.md
-└── requirements.txt
-```
-
----
-
 
 ## 🎯 Future Improvements
 
 - Hyperparameter Tuning
 - Cross Validation
-- Random Forest Classifier
-- XGBoost Classifier
-- Decision Tree Classifier
-- Gradient Boosting
 - Deploy using Flask or Django
 - Create a Web Interface
 - Improve Prediction Accuracy
