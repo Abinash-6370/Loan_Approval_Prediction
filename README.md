@@ -109,6 +109,8 @@ The models were evaluated using:
 - Deploy using Flask or Django
 - Create a Web Interface
 - Improve Prediction Accuracy
+- LightGBM
+- CATTBOOST
 
 ---
 
